@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f7f7f5" />
+    <meta name="description" content="A thoughtful little library of notes, ideas, and things worth sharing." />
+    <title>Fieldnotes — ideas worth keeping</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="Main navigation">
+        <a class="brand" href="/" aria-label="Fieldnotes home">
+          <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M9 5.8h9.4l5.1 5.1v15.3H9z"/><path d="M18.2 6v5.3h5.1M12.7 16h7.2M12.7 20h7.2"/></svg></span>
+          <span class="brand-word">fieldnotes<span class="brand-period">.</span><small>THE COMMUNITY NOTEBOOK</small></span>
+        </a>
+
+        <div class="sidebar-label">YOUR SPACE</div>
+        <nav class="primary-nav">
+          <button class="nav-link is-active" data-view="explore"><span class="nav-icon"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.4"/><path d="m16 16 4.2 4.2"/><path d="M8.4 10.8h4.8M10.8 8.4v4.8"/></svg></span>Explore notes</button>
+          <button class="nav-link" data-view="dashboard" id="dashboard-link" hidden><span class="nav-icon"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="6.5" height="6.5" rx="1.4"/><rect x="13.5" y="4" width="6.5" height="4" rx="1.2"/><rect x="13.5" y="10.5" width="6.5" height="9.5" rx="1.4"/><rect x="4" y="13" width="6.5" height="7" rx="1.4"/></svg></span>Dashboard</button>
+          <button class="nav-link" data-view="mine" id="my-notes-link" hidden><span class="nav-icon"><svg viewBox="0 0 24 24"><path d="M6 3.8h8.6L19 8.2v12H6z"/><path d="M14.4 4v4.4H19M9 12h7M9 16h5"/></svg></span>My notes<span class="nav-count" id="my-count">0</span></button>
+        </nav>
+
+        <div class="sidebar-divider"></div>
+        <div class="sidebar-label topics-label">POPULAR TOPICS</div>
+        <div class="sidebar-topics" id="sidebar-topics"></div>
+
+        <div class="sidebar-bottom">
+          <div class="community-card"><div class="community-spark">✳</div><strong>Good ideas grow<br />when they’re shared.</strong><span>Leave a little knowledge for the next person.</span></div>
+          <div class="sidebar-user" id="sidebar-user"></div>
+        </div>
+      </aside>
+
+      <main class="main-area">
+        <header class="topbar">
+          <div class="mobile-brand"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M9 5.8h9.4l5.1 5.1v15.3H9z"/><path d="M18.2 6v5.3h5.1M12.7 16h7.2M12.7 20h7.2"/></svg></span><span>fieldnotes<span class="brand-period">.</span></span></div>
+          <div class="topbar-context"><span class="context-dot"></span> A quieter corner of the internet</div>
+          <div class="topbar-actions" id="topbar-actions"></div>
+        </header>
+
+        <div class="content-wrap">
+          <section class="welcome-row" id="welcome-row">
+            <div><div class="eyebrow"><span class="eyebrow-line"></span> THE COMMUNITY NOTEBOOK</div><h1 id="page-title">Ideas worth <em>keeping.</em></h1><p id="page-subtitle">A growing collection of notes, discoveries, and little things that make life easier.</p></div>
+            <div class="welcome-stats"><div class="stat-item"><strong id="stat-notes">—</strong><span>notes shared</span></div><span class="stat-divider"></span><div class="stat-item"><strong id="stat-writers">—</strong><span>curious minds</span></div></div>
+          </section>
+
+          <section class="feature-banner" id="feature-banner" aria-label="Welcome to Fieldnotes">
+            <div class="feature-copy"><span class="feature-kicker"><span class="feature-spark">✳</span> A NOTEBOOK FOR EVERYONE</span><h2>Small notes.<br /><span>Big “aha” moments.</span></h2><p>Find a fresh perspective, leave a helpful thought, and keep the good ideas moving.</p><button class="feature-cta" id="feature-cta">Share your first note <span aria-hidden="true">↗</span></button></div>
+            <div class="feature-art" aria-hidden="true"><div class="art-ring ring-one"></div><div class="art-ring ring-two"></div><div class="art-orb orb-lilac"></div><div class="art-orb orb-peach"></div><div class="art-note note-back"><span>little things</span><b>add up</b></div><div class="art-note note-front"><span class="note-mini-line"></span><b>Keep the<br />good stuff.</b><i>✳</i></div><span class="art-doodle doodle-one">✳</span><span class="art-doodle doodle-two">· · ·</span><span class="art-doodle doodle-three">↗</span></div>
+          </section>
+
+          <section class="library-section" id="library-section" aria-label="Notes library">
+            <div class="section-heading"><div><div class="eyebrow eyebrow-library"><span class="eyebrow-line"></span> THE LIBRARY</div><h2 id="list-title">Fresh from the community</h2></div><div class="sort-switch" role="group" aria-label="Sort notes"><button class="sort-button is-selected" data-sort="newest">Newest</button><button class="sort-button" data-sort="popular">Most discussed</button></div></div>
+            <label class="search-field"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.4"/><path d="m16 16 4.2 4.2"/></svg><input type="search" id="search-input" placeholder="Search notes, topics, or people…" autocomplete="off" /><kbd>⌘ K</kbd><button class="clear-search" id="clear-search" aria-label="Clear search" hidden>×</button></label>
+            <div class="filter-row"><div class="topic-filters" id="topic-filters" aria-label="Filter by topic"></div><span class="results-label" id="results-label"></span></div>
+            <div class="notes-grid" id="notes-grid" aria-live="polite"></div>
+            <div class="empty-state" id="empty-state" hidden><div class="empty-icon">⌕</div><h3 id="empty-title">No notes found</h3><p id="empty-copy">Try another search or topic. The right idea is out there.</p><button class="text-button" id="reset-filters">Clear all filters <span aria-hidden="true">→</span></button></div>
+            <div class="library-footer"><span>MADE OF SHARED CURIOSITY <span class="footer-star">✳</span></span><span id="footer-count">A few good ideas, and counting.</span></div>
+          </section>
+
+          <section class="dashboard-view" id="dashboard-view" hidden aria-labelledby="dashboard-heading">
+            <div class="dashboard-welcome">
+              <div>
+                <div class="eyebrow"><span class="eyebrow-line"></span> YOUR DASHBOARD</div>
+                <h1 id="dashboard-heading">Good to see you, <em id="dashboard-name">friend</em>.</h1>
+                <p>A little snapshot of the ideas you’ve put into the world.</p>
+              </div>
+              <button class="primary-button dashboard-create" data-create>Write a note <span>＋</span></button>
+            </div>
+
+            <div class="dashboard-stats" aria-label="Your writing statistics">
+              <article class="dashboard-stat-card"><span class="dashboard-stat-icon notes-icon">▤</span><div><span>Notes published</span><strong id="dashboard-note-count">0</strong></div><span class="dashboard-stat-foot">in your library</span></article>
+              <article class="dashboard-stat-card"><span class="dashboard-stat-icon comments-icon">✳</span><div><span>Comments received</span><strong id="dashboard-comment-count">0</strong></div><span class="dashboard-stat-foot">on your notes</span></article>
+              <article class="dashboard-stat-card"><span class="dashboard-stat-icon replies-icon">↗</span><div><span>Comments written</span><strong id="dashboard-reply-count">0</strong></div><span class="dashboard-stat-foot">around the community</span></article>
+              <article class="dashboard-stat-card"><span class="dashboard-stat-icon month-icon">✦</span><div><span>Shared this month</span><strong id="dashboard-month-count">0</strong></div><span class="dashboard-stat-foot">fresh ideas</span></article>
+            </div>
+
+            <div class="dashboard-columns">
+              <section class="dashboard-panel">
+                <div class="dashboard-panel-heading">
+                  <div><span class="dashboard-overline">YOUR WRITING</span><h2>Recent notes</h2></div>
+                  <button class="dashboard-link" data-view="mine">All notes <span aria-hidden="true">→</span></button>
+                </div>
+                <div class="dashboard-note-list" id="dashboard-notes"></div>
+              </section>
+              <div class="dashboard-side-column">
+                <section class="dashboard-panel">
+                  <div class="dashboard-panel-heading">
+                    <div><span class="dashboard-overline">IN THE CONVERSATION</span><h2>Recent comments</h2></div>
+                  </div>
+                  <div class="dashboard-activity-list" id="dashboard-activity"></div>
+                </section>
+                <section class="dashboard-prompt">
+                  <span class="dashboard-prompt-spark" aria-hidden="true">✳</span>
+                  <span class="dashboard-overline">A FIELDNOTES PROMPT</span>
+                  <h2>What’s something you know now that you wish you knew last year?</h2>
+                  <button data-create>Turn it into a note <span aria-hidden="true">↗</span></button>
+                </section>
+              </div>
+            </div>
+            <button class="dashboard-discover" data-view="explore"><span>⌕</span> Make room for one more good idea <b>Explore the community →</b></button>
+          </section>
+        </div>
+        <footer class="mobile-footer"><button data-view="explore" class="mobile-nav-item is-active"><span>⌕</span>Explore</button><button data-view="dashboard" class="mobile-nav-item" id="mobile-dashboard" hidden><span>▦</span>Dashboard</button><button data-view="mine" class="mobile-nav-item" id="mobile-my-notes" hidden><span>▤</span>My notes</button><button class="mobile-create" id="mobile-create" aria-label="Create a note">＋</button></footer>
+      </main>
+    </div>
+
+    <dialog class="modal" id="auth-modal" aria-labelledby="auth-title"><button class="modal-close" data-close="auth-modal" aria-label="Close">×</button><div class="modal-brand"><span class="brand-mark"><svg viewBox="0 0 32 32"><path d="M9 5.8h9.4l5.1 5.1v15.3H9z"/><path d="M18.2 6v5.3h5.1M12.7 16h7.2M12.7 20h7.2"/></svg></span>fieldnotes<span class="brand-period">.</span></div><span class="modal-eyebrow" id="auth-kicker">YOUR SPACE IS WAITING</span><h2 id="auth-title">Welcome back</h2><p class="modal-intro" id="auth-intro">Pick up where your curiosity left off.</p><form id="auth-form"><label class="form-field" id="name-field" hidden><span>Your name</span><input name="name" type="text" autocomplete="name" minlength="2" maxlength="40" placeholder="What should we call you?" /></label><label class="form-field"><span>Email address</span><input name="email" type="email" autocomplete="email" required placeholder="you@example.com" /></label><label class="form-field"><span>Password</span><input name="password" type="password" autocomplete="current-password" minlength="8" required placeholder="At least 8 characters" /></label><div class="form-error" id="auth-error" role="alert"></div><button class="primary-button modal-submit" type="submit" id="auth-submit">Log in <span>→</span></button></form><p class="auth-switch"><span id="auth-switch-copy">New around here?</span> <button type="button" id="auth-switch">Create an account</button></p><div class="modal-footnote">A thoughtful space, made better by you.</div></dialog>
+
+    <dialog class="modal note-modal" id="note-modal" aria-labelledby="note-modal-title"><button class="modal-close" data-close="note-modal" aria-label="Close">×</button><span class="modal-eyebrow" id="note-modal-kicker">ADD SOMETHING GOOD</span><h2 id="note-modal-title">Share a note</h2><p class="modal-intro">A useful thought can make someone’s whole day.</p><form id="note-form"><label class="form-field"><span>Give it a clear title</span><input name="title" type="text" maxlength="120" minlength="4" required placeholder="The tiny habit that changed my mornings" /></label><label class="form-field"><span>Your note</span><textarea name="content" rows="7" maxlength="9000" minlength="10" required placeholder="Write the idea you wish someone had shared with you…"></textarea><small class="field-hint">A few honest sentences go a long way.</small></label><label class="form-field"><span>Topics <small class="optional-label">optional · up to 5</small></span><input name="tags" type="text" placeholder="learning, creativity, work" /><small class="field-hint">Separate each topic with a comma.</small></label><div class="form-error" id="note-error" role="alert"></div><div class="form-actions"><button type="button" class="secondary-button" data-close="note-modal">Cancel</button><button class="primary-button" type="submit" id="note-submit">Publish note <span>↗</span></button></div></form></dialog>
+
+    <div class="toast-region" id="toast-region" aria-live="polite" aria-atomic="true"></div>
+    <script src="/app.js" defer></script>
+  </body>
+</html>
+

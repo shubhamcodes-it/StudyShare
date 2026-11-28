@@ -1,0 +1,13 @@
+{
+  "name": "fieldnotes-sharing-platform",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A full-stack community notes sharing platform.",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
+
