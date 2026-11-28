@@ -263,4 +263,3 @@ const server = http.createServer(async (req, res) => {
 const port = Number(process.env.PORT) || 8000;
 const host = process.env.HOST || 'localhost';
 server.listen(port, host, () => console.log(`Fieldnotes is ready at http://localhost:${port}`));
-

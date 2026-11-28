@@ -21,4 +21,3 @@ Open [http://localhost:8000](http://localhost:8000). The first run creates `data
 - Responsive browser UI served by the same Node server; all state is stored locally in a JSON file.
 
 This is a self-contained starter app intended for local development. Sessions are held in memory and end when the server restarts.
-
